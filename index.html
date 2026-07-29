@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>할일</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-shape bg-shape--one" aria-hidden="true"></div>
+    <div class="bg-shape bg-shape--two" aria-hidden="true"></div>
+
+    <main class="app">
+      <header class="header">
+        <p class="brand">냉장고 구조대</p>
+        <h1 class="title">버리기 전에, 맛있게 구출하세요</h1>
+        <p class="subtitle">냉장고 속 식재료와 남은 음식을 기록해요.</p>
+      </header>
+
+      <form class="todo-form" id="todo-form" autocomplete="off">
+        <label class="sr-only" for="todo-input">구출할 음식</label>
+        <input
+          type="text"
+          id="todo-input"
+          class="todo-input"
+          placeholder="예: 남은 계란 몇개, 우유 몇 리터..."
+          maxlength="120"
+          required
+        />
+        <button type="submit" class="btn btn-primary">구출 목록에 추가</button>
+      </form>
+
+      <section class="todo-section" aria-labelledby="list-heading">
+        <div class="list-meta">
+          <h2 id="list-heading" class="list-heading">구출 대기 목록</h2>
+          <p class="count" id="todo-count">0개</p>
+        </div>
+        <ul class="todo-list" id="todo-list"></ul>
+        <p class="empty" id="empty-state">아직 구출할 음식이 없습니다.</p>
+      </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
